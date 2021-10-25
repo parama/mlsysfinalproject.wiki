@@ -1,0 +1,1 @@
+Notes on whatever we find out, if it makes sense to put it here instead of the whatsapp group =)
