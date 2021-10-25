@@ -5,15 +5,15 @@
 
 ## Data
 - [ ] email Jialin about datasets @weifanjiang
-- [ ] look through benchmark repo @parama @sarahmish
+- [ ] look through [benchmark repo](https://github.com/learnedsystems/SOSD) @parama @sarahmish
    - [ ] look into paper (what metrics, what specific data) @sarahmish
 - [ ] construct synthetic data workload (contingent on original set of queries) 
 - [ ] running code to generate synthetic queries and then automating it w/ script @parama
 - [ ] learn some rust @parama
 
 ## Model
-- [ ] running RMI model (install, use, understand) @parama @sarahmish
-- [ ] running Alex model (install, use, understand) @weifanjiang @sarahmish
+- [ ] running [RMI model](https://github.com/learnedsystems/RMI) (install, use, understand) @parama @sarahmish
+- [ ] running [Alex model](https://github.com/microsoft/ALEX) (install, use, understand) @weifanjiang @sarahmish
 - [ ] changing it to run w/ weighted loss function and seeing how that affects performance @sarahmish
 
 ## Report
