@@ -2,20 +2,23 @@
 
 ***
 
+
 ## Data
 - [ ] email Jialin about datasets @weifanjiang
-- [ ] look through benchmark repo
+- [ ] look through benchmark repo @parama (rust)
+   - [ ] look into paper (what metrics, what specific data)
 - [ ] construct synthetic data workload (contingent on original set of queries) 
-- [ ] running code to generate synthetic queries and then automating it w/ script
+- [ ] running code to generate synthetic queries and then automating it w/ script @parama
+- [ ] learn some rust @parama
 
 ## Model
-- [ ] running RMI model (install, use, understand)
-- [ ] running Alex model (install, use, understand)
-- [ ] changing it to run w/ weighted loss function and seeing how that affects performance 
+- [ ] running RMI model (install, use, understand) @parama @sarahmish
+- [ ] running Alex model (install, use, understand) @weifanjiang @sarahmish
+- [ ] changing it to run w/ weighted loss function and seeing how that affects performance @sarahmish
 
 ## Report
 
-- [ ] Introduction
-- [ ] Related Work
+- [ ] Introduction @parama
+- [ ] Related Work @sarahmish
 - [ ] Proposed Solution
-- [ ] Preliminary Results
+- [ ] Preliminary Results 
