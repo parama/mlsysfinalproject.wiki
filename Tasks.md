@@ -6,7 +6,7 @@
 ## Data
 - [ ] email Jialin about datasets @weifanjiang
 - [ ] look through benchmark repo @parama (rust)
-   - [ ] look into paper (what metrics, what specific data)
+   - [ ] look into paper (what metrics, what specific data) @sarahmish
 - [ ] construct synthetic data workload (contingent on original set of queries) 
 - [ ] running code to generate synthetic queries and then automating it w/ script @parama
 - [ ] learn some rust @parama
