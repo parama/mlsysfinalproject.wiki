@@ -6,7 +6,7 @@
 ## Data
 - [x] email Jialin about datasets @weifanjiang
 - [ ] look through [benchmark repo](https://github.com/learnedsystems/SOSD) @parama @sarahmish
-   - [ ] look into paper (what metrics, what specific data) @sarahmish
+   - [x] look into paper (what metrics, what specific data) @sarahmish
       - Mispredictions
       - Search Time
 - [ ] construct synthetic data workload (contingent on original set of queries) 
