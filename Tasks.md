@@ -10,6 +10,7 @@
       - Mispredictions
       - Search Time
 - [ ] construct synthetic data workload (contingent on original set of queries) @weifanjiang
+   - restrict datasets from SOSD to `200M_uint64`
 - [ ] running code to generate synthetic queries and then automating it w/ script @parama
 - [ ] learn some rust @parama
 
