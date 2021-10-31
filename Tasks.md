@@ -9,7 +9,7 @@
    - [x] look into paper (what metrics, what specific data) @sarahmish
       - Mispredictions
       - Search Time
-- [ ] construct synthetic data workload (contingent on original set of queries) 
+- [ ] construct synthetic data workload (contingent on original set of queries) @weifanjiang
 - [ ] running code to generate synthetic queries and then automating it w/ script @parama
 - [ ] learn some rust @parama
 
