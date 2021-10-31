@@ -4,7 +4,7 @@
 
 
 ## Data
-- [ ] email Jialin about datasets @weifanjiang
+- [x] email Jialin about datasets @weifanjiang
 - [ ] look through [benchmark repo](https://github.com/learnedsystems/SOSD) @parama @sarahmish
    - [ ] look into paper (what metrics, what specific data) @sarahmish
       - Mispredictions
