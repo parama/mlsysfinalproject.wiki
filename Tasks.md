@@ -5,11 +5,11 @@
 
 ## Data
 - [x] email Jialin about datasets @weifanjiang
-- [ ] look through [benchmark repo](https://github.com/learnedsystems/SOSD) @parama @sarahmish
+- [x] look through [benchmark repo](https://github.com/learnedsystems/SOSD) @parama @sarahmish
    - [x] look into paper (what metrics, what specific data) @sarahmish
       - Mispredictions
       - Search Time
-- [ ] construct synthetic data workload (contingent on original set of queries) @weifanjiang
+- [x] construct synthetic data workload (contingent on original set of queries) @weifanjiang
    - restrict datasets from SOSD to `200M_uint64`
 - [ ] running code to generate synthetic queries and then automating it w/ script @parama
 - [ ] learn some rust @parama
@@ -21,7 +21,7 @@
 
 ## Report
 
-- [ ] Introduction @parama
-- [ ] Related Work @sarahmish
-- [ ] Proposed Solution
+- [x] Introduction @parama
+- [x] Related Work @sarahmish
+- [x] Proposed Solution
 - [ ] Preliminary Results 
